@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./Assets/img/icons8-zomato-50.png">
+    <title>Zomato</title>
+    <!-- css files  -->
+    <link rel="stylesheet" href="./Assets/CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./Assets/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./Assets/CSS/style.css">
+</head>
+<body>
+    <!-- header start -->
+    <header class="bg-transparent position-absolute w-100 z-1">
+        <div class="container py-3 px-3">
+            <div class="row justify-content-between">
+                <div class="col-3">
+                    <div>
+                        <a href="#" class="text-white"><i class="bi bi-phone"></i> Get the App</a>
+                    </div>
+                </div>
+                <div class="col-7">
+                    <div class="d-flex justify-content-end">
+                        <ul class="list-unstyled d-flex">
+                            <li><a href="#" class="text-white me-3 fs-5">Investor Relations</a></li>
+                            <li><a href="#" class="text-white me-3 fs-5">Add Restaurent</a></li>
+                            <li><a href="#" class="text-white me-3 fs-5">Log In</a></li>
+                            <li><a href="#" class="text-white me-3 fs-5">Sign Up</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header> 
+    <!-- header end   -->
+    <!-- main start  -->
+    <main>
+        <!-- banner start -->
+        <section class="banner" style="height: 450px;">
+            <div class="container position-relative">
+                <div class="row">
+                    <div class="d-flex justify-content-center" style="margin-top: 90px;">
+                        <img class="img-fluid" src="./Assets/img/8313a97515fcb0447d2d77c276532a511583262271.avif" alt="zomato" style="width: 300px;">
+                    </div>
+                    <div class="d-flex justify-content-center mt-3">
+                        <p class="text-white fw-semibold fs-1">Discover the best food & drinks in Ahmedabad</p>
+                    </div>
+                    <div class="d-flex justify-content-center mt-3">
+                        <div class="col-12 col-md-10 col-lg-8 rounded-3 py-2 px-2" style="background-color: white;">
+                            <div class="d-flex">
+                                <div class="dropdown">
+                                    <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <i class="bi bi-geo-alt-fill text-danger"></i> <span class="text-muted">Ahmedabad</span>
+                                    </button>
+                                    <ul class="dropdown-menu">
+                                      <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-crosshair"></i> Detect Current location</a></li>
+                                    </ul>
+                                </div>
+                                <div class="ms-3 border-start border-1 border-secondary">
+                                    <div class=" d-block" style="height: 100%;">
+                                        <div class="ms-2 mt-2">
+                                            <i class="bi bi-search"></i>
+                                        </div>
+                                    </div>    
+                                </div>
+                                    <input type="email" class="form-control border border-0" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Search for resturants, cuisines...">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- banner end -->
+        <!-- b-bottom start   -->
+        <section class="b-bottom py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <a href="#">
+                            <div class="card rounded-3">
+                                <div class="c-img">
+                                    <img src="./Assets/img/e5b8785c257af2a7f354f1addaf37e4e1647364814.avif" class="card-img-top"  alt="...">
+                                </div>
+                                <div class="card-body">
+                                  <h5 class="card-title text-dark fw-normal">Order Online</h5>
+                                  <p class="card-text text-muted">Stay home and order from doorstep</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <a href="#">
+                            <div class="card rounded-3">
+                                <div class="c-img">
+                                    <img src="./Assets/img/d026b357feb0d63c997549f6398da8cc1647364915.avif" class="card-img-top"  alt="...">
+                                </div>
+                                <div class="card-body">
+                                  <h5 class="card-title text-dark fw-normal">Order Online</h5>
+                                  <p class="card-text text-muted">Stay home and order from doorstep</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <a href="#">
+                            <div class="card rounded-3">
+                                <div class="c-img">
+                                    <img src="./Assets/img/371de657644f1b5818fcb5d83387c8c91722851940.jpeg" class="card-img-top"  alt="...">
+                                </div>
+                                <div class="card-body">
+                                  <h5 class="card-title text-dark fw-normal">Order Online</h5>
+                                  <p class="card-text text-muted">Stay home and order from doorstep</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section> 
+        <!-- b-bottom end   -->
+        <!-- collection start  -->
+        <section class="collection">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="display-6 fw-bold">Collections</h2>
+                        <p class="fs-5 d-inline-block">Explore curated lists of top restaurants, cafes, pubs, and bars in Ahmedabad, based on trends</p>
+                        <a href="#" class="text-danger ms-3" style="font-size: 18px;">All collections in Ahmedabad <i class="bi bi-caret-right-fill"></i></a>
+                    </div>
+                </div>
+                <div class="row g-4 my-3 pb-5">
+                    <div class="col-12 col-md-6 col-lg-3 position-relative" style="height: 330px;">
+                        <a href="#">
+                            <img src="./Assets/img/6922d49fb675d0490edb652abf5ca45f_1727171275(1).avif" alt="" style="height: 100%;background-color: rgba(0, 0, 0, 0.521);" class="rounded-3">
+                            <div class="position-absolute bottom-0 px-2">
+                                <p class="text-white fw-bold mb-0 fs-5">Newly Opened Restaurent</p>
+                                <p class="text-white fw-bold">6 opens <i class="bi bi-caret-right-fill"></i></p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3 position-relative" style="height: 330px;">
+                        <a href="#">
+                            <img src="./Assets/img/684397cd092de6a98862220e8cc40aca_1724236728(2).avif" alt="" style="height: 100%;background-color: rgba(0, 0, 0, 0.521);" class="rounded-3">
+                            <div class="position-absolute bottom-0 px-2">
+                                <p class="text-white fw-bold mb-0 fs-5">Top tending spots</p>
+                                <p class="text-white fw-bold">28 opens <i class="bi bi-caret-right-fill"></i></p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3 position-relative" style="height: 330px;">
+                        <a href="#">
+                            <img src="./Assets/img/ce8f94a179d859d01f94c441d67ef5ad_1706256864(3).avif" alt="" style="height: 100%;background-color: rgba(0, 0, 0, 0.521);" class="rounded-3">
+                            <div class="position-absolute bottom-0 px-2">
+                                <p class="text-white fw-bold mb-0 fs-5">The Legend Ahmedabad</p>
+                                <p class="text-white fw-bold">16 opens <i class="bi bi-caret-right-fill"></i></p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3 position-relative" style="height: 330px;">
+                        <a href="#">
+                            <img src="./Assets/img/757a7716d0478d646babef06ed7e8e2b_1709813110(4).avif" alt="" style="height: 100%;background-color: rgba(0, 0, 0, 0.521);" class="rounded-3">
+                            <div class="position-absolute bottom-0 px-2">
+                                <p class="text-white fw-bold mb-0 fs-5">Best Buffets in Twon</p>
+                                <p class="text-white fw-bold">26 opens <i class="bi bi-caret-right-fill"></i></p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section> 
+        <!-- collection end   -->
+        <!-- popular start   -->
+        <section class="popular">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="display-6">Popular localities in and around <span class="fw-bold">Ahmedabad</span></h2>
+                    </div>
+                </div>
+                <div class="row g-4 mt-3 mb-5">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="border sh border-1 rounded-3 px-2 py-2" style="border-color: lightgray;">
+                            <a href="#" style="height: 100%;">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h4 class="text-dark fwmy">Bodakdev</h4>
+                                    <h5 class="fw-light text-dark">501 places</h5>
+                                    </div>
+                                    <div class="my-auto">
+                                        <i class="bi bi-chevron-right text-dark d-block float-end"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="border sh border-1 rounded-3 px-2 py-2" style="border-color: lightgray;">
+                            <a href="#" style="height: 100%;">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h4 class="text-dark fwmy">Navrangpura</h4>
+                                        <h5 class="fw-light text-dark">422 places</h5>
+                                    </div>
+                                    <div class="my-auto">
+                                        <i class="bi bi-chevron-right text-dark d-block float-end"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="border sh border-1 rounded-3 px-2 py-2" style="border-color: lightgray;">
+                            <a href="#" style="height: 100%;">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h4 class="text-dark fwmy">Prahlad Nagar</h4>
+                                        <h5 class="fw-light text-dark">258 places</h5>
+                                    </div>
+                                    <div class="my-auto">
+                                        <i class="bi bi-chevron-right text-dark d-block float-end"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="border sh border-1 rounded-3 px-2 py-2" style="border-color: lightgray;">
+                            <a href="#" style="height: 100%;">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h4 class="text-dark fwmy">Satellite</h4>
+                                        <h5 class="fw-light text-dark">431 places</h5>
+                                    </div>
+                                    <div class="my-auto">
+                                        <i class="bi bi-chevron-right text-dark d-block float-end"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="border sh border-1 rounded-3 px-2 py-2" style="border-color: lightgray;">
+                            <a href="#" style="height: 100%;">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h4 class="text-dark fwmy">Vastrapur</h4>
+                                        <h5 class="fw-light text-dark">313 places</h5>
+                                    </div>
+                                    <div class="my-auto">
+                                        <i class="bi bi-chevron-right text-dark d-block float-end"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="border sh border-1 rounded-3 px-2 py-2" style="border-color: lightgray;">
+                            <a href="#" style="height: 100%;">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h4 class="text-dark fwmy">C G Road</h4>
+                                        <h5 class="fw-light text-dark">114 places</h5>
+                                    </div>
+                                    <div class="my-auto">
+                                        <i class="bi bi-chevron-right text-dark d-block float-end"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="border sh border-1 rounded-3 px-2 py-2" style="border-color: lightgray;">
+                            <a href="#" style="height: 100%;">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h4 class="text-dark fwmy">Prahlad Nagar</h4>
+                                        <h5 class="fw-light text-dark">258 places</h5>
+                                    </div>
+                                    <div class="my-auto">
+                                        <i class="bi bi-chevron-right text-dark d-block float-end"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="border sh border-1 rounded-3 px-2 py-2" style="border-color: lightgray;">
+                            <a href="#" style="height: 100%;">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <h4 class="text-dark fwmy">Prahlad Nagar</h4>
+                                        <h5 class="fw-light text-dark">258 places</h5>
+                                    </div>
+                                    <div class="my-auto">
+                                        <i class="bi bi-chevron-right text-dark d-block float-end"></i>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="border sh border-1 rounded-3 px-2 py-2" style="border-color: lightgray;height: 86.6px;">
+                                <div class="d-flex justify-content-center align-items-center" style="height: 100%;">
+                                <a href="#">
+                                    <h4 class="text-dark fw-light">see more <i class="bi bi-chevron-down"></i></h4>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section> 
+        <!-- popular end   -->
+        <!-- app start   -->
+        <section class="app py-3" style="background-color: #FFFBF7;">
+            <div class="container">
+                <div class="row mt-5">
+                    <div class="col-12 col-md-6">
+                        <div class="d-flex justify-content-end">
+                            <img src="./Assets/img/Phone.avif" alt="" style="width: 80% !important;">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div>
+                            <h2 class="display-5 fw-normal">Get the Zomato app </h2>
+                            <p class="fs-5 text-muted mt-3">We will send you a link, open it on your phone to download the app</p>
+                            <div class="d-flex mt-3 col-6 justify-content-between">
+                                <div class="form-check fs-5 fw-light">
+                                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1" checked>
+                                    <label class="form-check-label" for="flexRadioDefault1">
+                                      Email
+                                    </label>
+                                  </div>
+                                  <div class="form-check fs-5 fw-light">
+                                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2">
+                                    <label class="form-check-label" for="flexRadioDefault2">
+                                      Phone
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="d-flex mt-2">
+                                <div class="mb-3 col-6">
+                                    <label for="exampleFormControlInput1" class="form-label">Email</label>
+                                    <input type="email" class="form-control px-3 py-2" id="exampleFormControlInput1" placeholder="Email">
+                                </div>
+                                <div class="ms-2 col-md-6 col-lg-4">
+                                    <div class="d-flex justify-content-center align-items-center" style="height: 100%;">
+                                        <div class="btn btn-danger px-3 py-2 mt-3">
+                                            <a href="#" class="text-white">Share App Link</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-muted fs-5">Get App From</p>
+                            <div class="d-flex">
+                                <div class="col-4 col-md-6 col-lg-4">
+                                    <img src="./Assets/img/google-play.svg" alt="">
+                                </div>
+                                <div class="col-4 col-md-6 col-lg-4 ms-3">
+                                    <img src="./Assets/img/app-store.svg" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> 
+        <!-- app end  -->
+        <!-- near me start  -->
+        <section class="near-me my-5" style="background-color: #FCFCFC;">
+            <div class="container">
+                <div class="row g-5">
+                    <h2 class="display-6 fw-normal">Explore options near me</h2>
+                </div>
+                <div class="row g-3 mt-3">
+                    <div class="col-12">
+                        <div class="accordion accordion-flush" id="accordionFlushExample">
+                            <div class="accordion-item border border-1 border-secondary rounded-3">
+                              <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fs-4 text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                                    Popular cuisines near me
+                                </button>
+                              </h2>
+                              <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">Bakery near me .Beverages near me .Biryani near me .Burger near me .Cafe near me .Chinese near me .Coffee near me .Continental near me .Desserts near me .Gujarati near me .Ice Cream near me .Italian near me .North Indian near me .Pasta near me .Pizza near me .Sandwich near me .Shake near me .South Indian near me .Street near me .Tea near me</div>
+                              </div>
+                            </div>
+                        </div>      
+                    </div>
+                    <div class="col-12">
+                        <div class="accordion accordion-flush" id="accordionFlushExample">
+                            <div class="accordion-item border border-1 border-secondary rounded-3">
+                              <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fs-4 text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse2" aria-expanded="false" aria-controls="flush-collapseOne">
+                                    Popular restaurant types near me
+                                </button>
+                              </h2>
+                              <div id="flush-collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">Bakery near me .Beverages near me .Biryani near me .Burger near me .Cafe near me .Chinese near me .Coffee near me .Continental near me .Desserts near me .Gujarati near me .Ice Cream near me .Italian near me .North Indian near me .Pasta near me .Pizza near me .Sandwich near me .Shake near me .South Indian near me .Street near me .Tea near me</div>
+                              </div>
+                            </div>
+                        </div>      
+                    </div>
+                    <div class="col-12">
+                        <div class="accordion accordion-flush" id="accordionFlushExample">
+                            <div class="accordion-item border border-1 border-secondary rounded-3">
+                              <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fs-4 text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse3" aria-expanded="false" aria-controls="flush-collapseOne">
+                                    Top restaurant chains
+                                </button>
+                              </h2>
+                              <div id="flush-collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">Bakery near me .Beverages near me .Biryani near me .Burger near me .Cafe near me .Chinese near me .Coffee near me .Continental near me .Desserts near me .Gujarati near me .Ice Cream near me .Italian near me .North Indian near me .Pasta near me .Pizza near me .Sandwich near me .Shake near me .South Indian near me .Street near me .Tea near me</div>
+                              </div>
+                            </div>
+                        </div>      
+                    </div>
+                    <div class="col-12">
+                        <div class="accordion accordion-flush" id="accordionFlushExample">
+                            <div class="accordion-item border border-1 border-secondary rounded-3">
+                              <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fs-4 text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapse4" aria-expanded="false" aria-controls="flush-collapseOne">
+                                    Cities we deliver to
+                                </button>
+                              </h2>
+                              <div id="flush-collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">Bakery near me .Beverages near me .Biryani near me .Burger near me .Cafe near me .Chinese near me .Coffee near me .Continental near me .Desserts near me .Gujarati near me .Ice Cream near me .Italian near me .North Indian near me .Pasta near me .Pizza near me .Sandwich near me .Shake near me .South Indian near me .Street near me .Tea near me</div>
+                              </div>
+                            </div>
+                        </div>      
+                    </div>
+                </div>
+            </div>
+        </section> 
+        <!-- near me end  -->
+    </main> 
+    <footer style="background-color: #F8F8F8;">
+        <div class="container">
+            <div class="row py-4">
+                <div class="col-12">
+                    <div class="d-flex justify-content-between">
+                        <div class="col-md-6 col-lg-5">
+                            <h1 class="fw-bold display-5">zomato</h1>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex justify-content-end align-items-center" style="height: 100%;">
+                                <div class="col-6 col-md-6 col-lg-3">
+                                    <select class="form-select" aria-label="Default select example">
+                                        <option selected><i class="bi bi-flag-fill text-dark"></i> India</option>
+                                        <option value="1">UAE</option>
+                                      </select>
+                                </div>
+                                <div class="col-6 col-md-6 col-lg-3 ms-2">
+                                    <select class="form-select" aria-label="Default select example">
+                                        <option selected><i class="bi bi-globe text-dark"></i> English</option>
+                                        <option value="1">Hindi</option>
+                                        <option value="2">Gujarati</option>
+                                        <option value="3">Marathi</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-md-6 col-lg-3">
+                    <h4 class="fw-normal">About Zomato</h4>
+                    <ul class="list-unstyled mt-3">
+                        <li><a class="text-muted" href="#">Who We Are</a></li>
+                        <li><a class="text-muted" href="#">Blog</a></li>
+                        <li><a class="text-muted" href="#">Work With Us</a></li>
+                        <li><a class="text-muted" href="#">Investor Relations</a></li>  
+                        <li><a class="text-muted" href="#">Report Fraud</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-6 col-lg-3">
+                    <h4 class="fw-normal">Zomaverse</h4>
+                    <ul class="list-unstyled">
+                        <li><a class="text-muted" href="#">Zomato</a></li>
+                        <li><a class="text-muted" href="#">Blinkit</a></li>
+                        <li><a class="text-muted" href="#">District</a></li>
+                        <li><a class="text-muted" href="#">Finding India</a></li>  
+                        <li><a class="text-muted" href="#">Hyperpure</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-6 col-lg-3">
+                    <h4 class="fw-normal">Learn More</h4>
+                    <ul class="list-unstyled">
+                        <li><a class="text-muted" href="#">Privacy</a></li>
+                        <li><a class="text-muted" href="#">Security</a></li>
+                        <li><a class="text-muted" href="#">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-6 col-lg-3">
+                    <h4 class="fw-normal">Social Link</h4>
+                    <ul class="list-unstyled d-flex justify-content-center my-3">
+                        <li class="me-3"><a class="text-white rounded-circle bg-dark px-2 py-1" href="#"><i
+                                    class="bi bi-twitter-x"></i></a></li>
+                        <li class="me-3"><a class="text-white rounded-circle bg-dark px-2 py-1" href="#"><i
+                                    class="bi bi-facebook"></i></a></li>
+                        <li class="me-3"><a class="text-white rounded-circle bg-dark px-2 py-1" href="#"><i
+                                    class="bi bi-instagram"></i></a></li>
+                        <li class="me-3"><a class="text-white rounded-circle bg-dark px-2 py-1" href="#"><i
+                                    class="bi bi-linkedin"></i></a></li>
+                        <li class="me-3"><a class="text-white rounded-circle bg-dark px-2 py-1" href="#"><i
+                                    class="bi bi-youtube"></i></a></li>            
+                    </ul>
+                    <div class="col-6 col-md-6 col-lg-6 text-center">
+                        <img src="./Assets/img/google-play.svg" alt="">
+                    </div>
+                    <div class="col-6 col-md-6 col-lg-6 mt-2 text-center">
+                        <img src="./Assets/img/app-store.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- main end  -->
+    <script src="./Assets/JS/bootstrap.bundle.min.js"></script> 
+</body>
+</html>
